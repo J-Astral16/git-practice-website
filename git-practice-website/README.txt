@@ -18,3 +18,4 @@ We will learn Git step by step, starting with checking whether Git is installed.
 This is my first Git practice project.
 Learning Git is becoming easier!
 New feature: This website is being improved!
+This is my first project uploaded to GitHub.
