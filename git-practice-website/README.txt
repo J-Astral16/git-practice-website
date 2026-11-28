@@ -14,3 +14,5 @@ HOW TO OPEN
 GIT PRACTICE
 Do not change anything yet. First, open this folder in VS Code.
 We will learn Git step by step, starting with checking whether Git is installed.
+
+This is my first Git practice project.
